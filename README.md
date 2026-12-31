@@ -28,7 +28,7 @@ All in one store: **[ha-addons](https://github.com/gregorwolf1973/ha-addons)**
 
 ## 🎮 Games
 
-- [Zombi3D](https://github.com/gregorwolf1973/zombi3d-addon) – cooperative 3D zombie survival and combat game in the browser
+- [Zombi3D](https://github.com/gregorwolf1973/zombi3d-addon) – cooperative 3D zombie survival game in the browser
 - [Zombies in Oberbayern](https://github.com/gregorwolf1973/zombies-addon) – co-op zombie game on real Bavarian maps
 
 ## 🌳 Family history
